@@ -18,7 +18,7 @@ Languages I have experience with:
 Here are some of the projects I've worked on:
 
 - **[Taxi System](https://github.com/zizi-1385/Taxsi_system):** A console-based Java application simulating a ride-hailing service with location and fare calculation.
-- **[Rock, Paper, Scissors](https://github.com/zizi-1385/Rock-Paper-Scissors):** A simple interactive Python game. *(اگر این پروژه رو ساختی، لینکش رو بذار)*
+- **[Rock, Paper, Scissors](https://github.com/zizi-1385/Rock-Paper-Scissors):** A simple interactive Python game. 
 
 ---
 ⭐️ *Always eager to learn and explore new technologies!*
